@@ -6,11 +6,8 @@ function App() {
   return (
     <div className="App">
       <Navbar />
-      <header className="App-header">
-        <p>
-          Welcome
-          </p>
-      </header>
+      <Wrapper />
+
     </div>
   );
 }
