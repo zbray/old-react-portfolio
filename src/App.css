@@ -1,5 +1,5 @@
 .App {
-  text-align: center;
+  /* text-align: center; */
   background-color: #282c34;
 }
 
@@ -16,4 +16,13 @@
 
 .App-link {
   color: #61dafb;
+}
+
+#AboutMe {
+  flex:1;
+  align-items: right;
+  margin-top: 20px;
+  text-align: left;
+  max-width: 80%;
+  font-size: 60%;
 }
